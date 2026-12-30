@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" role="img" aria-labelledby="title">
+  <title id="title">Mockup Ruang Aksara di layar laptop</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEEAE0"/>
+      <stop offset="100%" stop-color="#DCD5C6"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D8D4CC"/>
+      <stop offset="100%" stop-color="#A8A39A"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#1A1916" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="960" height="660" fill="url(#bg)"/>
+  <!-- Soft architectural light band -->
+  <polygon points="0,0 440,0 240,660 0,660" fill="#FFFFFF" fill-opacity="0.32"/>
+  <!-- Desk horizon -->
+  <rect x="0" y="505" width="960" height="155" fill="#E3DDD0"/>
+  <line x1="0" y1="505" x2="960" y2="505" stroke="#CFC7B6" stroke-width="1"/>
+  <!-- Subtle leaf shadow -->
+  <g fill="#2A4D3E" fill-opacity="0.06">
+    <ellipse cx="145" cy="145" rx="22" ry="90" transform="rotate(34 145 145)"/>
+    <ellipse cx="95" cy="215" rx="18" ry="72" transform="rotate(56 95 215)"/>
+  </g>
+
+  <!-- Laptop -->
+  <g filter="url(#shadow)">
+    <!-- Screen lid -->
+    <rect x="160" y="112" width="640" height="404" rx="20" fill="#1E1E1C"/>
+    <rect x="176" y="128" width="608" height="370" rx="8" fill="#F8F7F4"/>
+    <!-- Camera dot -->
+    <circle cx="480" cy="120" r="2.5" fill="#4A4A45"/>
+
+    <!-- App UI Inside Screen: Ruang Aksara -->
+    <!-- Top Bar -->
+    <rect x="176" y="128" width="608" height="42" fill="#FFFFFF"/>
+    <line x1="176" y1="170" x2="784" y2="170" stroke="#E6E2D8" stroke-width="1"/>
+    <rect x="206" y="142" width="16" height="16" rx="4" fill="#2A4D3E"/>
+    <text x="230" y="154" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#191816">Ruang Aksara</text>
+    <g fill="#8A847A">
+      <rect x="556" y="147" width="42" height="5" rx="2.5"/>
+      <rect x="612" y="147" width="36" height="5" rx="2.5"/>
+      <rect x="662" y="147" width="44" height="5" rx="2.5"/>
+    </g>
+    <rect x="724" y="139" width="38" height="20" rx="10" fill="#2A4D3E"/>
+
+    <!-- Hero inside app -->
+    <text x="210" y="218" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.6" fill="#2A4D3E">KOLEKSI PILIHAN</text>
+    <text x="210" y="250" font-family="Georgia, serif" font-size="28" fill="#191816">Baca lebih tenang,</text>
+    <text x="210" y="278" font-family="Georgia, serif" font-size="28" font-style="italic" fill="#2A4D3E">simpan tiap gagasan.</text>
+    <rect x="210" y="294" width="215" height="6" rx="3" fill="#CFC9BC"/>
+    <rect x="210" y="308" width="175" height="6" rx="3" fill="#DDD8CE"/>
+    <rect x="210" y="330" width="96" height="26" rx="13" fill="#2A4D3E"/>
+    <text x="258" y="347" text-anchor="middle" font-family="sans-serif" font-size="9.5" fill="#FFFFFF">Mulai Baca</text>
+
+    <!-- Featured book card on right -->
+    <rect x="524" y="196" width="226" height="162" rx="10" fill="#FFFFFF" stroke="#E5E1D8"/>
+    <rect x="542" y="212" width="76" height="106" rx="5" fill="#2A4D3E"/>
+    <rect x="556" y="232" width="48" height="4" rx="2" fill="#8AB5A0"/>
+    <rect x="556" y="244" width="34" height="3" rx="1.5" fill="#D5E3DC"/>
+    <circle cx="580" cy="288" r="14" fill="none" stroke="#8AB5A0" stroke-width="1.5"/>
+    <rect x="634" y="220" width="94" height="7" rx="3.5" fill="#191816"/>
+    <rect x="634" y="236" width="66" height="5" rx="2.5" fill="#9E988E"/>
+    <rect x="634" y="260" width="96" height="4" rx="2" fill="#D8D3C9"/>
+    <rect x="634" y="271" width="84" height="4" rx="2" fill="#D8D3C9"/>
+    <rect x="634" y="282" width="70" height="4" rx="2" fill="#D8D3C9"/>
+    <rect x="634" y="302" width="96" height="5" rx="2.5" fill="#EAE6DC"/>
+    <rect x="634" y="302" width="64" height="5" rx="2.5" fill="#2A4D3E"/>
+
+    <!-- Bottom book shelf strip -->
+    <rect x="210" y="384" width="166" height="90" rx="8" fill="#FFFFFF" stroke="#E5E1D8"/>
+    <rect x="224" y="398" width="46" height="62" rx="4" fill="#C47B5B"/>
+    <rect x="282" y="408" width="76" height="6" rx="3" fill="#191816"/>
+    <rect x="282" y="422" width="54" height="4" rx="2" fill="#A59F94"/>
+    <rect x="282" y="446" width="76" height="4" rx="2" fill="#E6E2D8"/>
+
+    <rect x="394" y="384" width="166" height="90" rx="8" fill="#FFFFFF" stroke="#E5E1D8"/>
+    <rect x="408" y="398" width="46" height="62" rx="4" fill="#3B4E46"/>
+    <rect x="466" y="408" width="76" height="6" rx="3" fill="#191816"/>
+    <rect x="466" y="422" width="60" height="4" rx="2" fill="#A59F94"/>
+    <rect x="466" y="446" width="76" height="4" rx="2" fill="#E6E2D8"/>
+
+    <rect x="578" y="384" width="172" height="90" rx="8" fill="#FFFFFF" stroke="#E5E1D8"/>
+    <rect x="592" y="398" width="46" height="62" rx="4" fill="#8C8375"/>
+    <rect x="650" y="408" width="80" height="6" rx="3" fill="#191816"/>
+    <rect x="650" y="422" width="56" height="4" rx="2" fill="#A59F94"/>
+    <rect x="650" y="446" width="80" height="4" rx="2" fill="#E6E2D8"/>
+
+    <!-- Laptop base -->
+    <path d="M104 516 L856 516 L838 534 C830 540, 818 542, 804 542 L156 542 C142 542, 130 540, 122 534 Z" fill="url(#metal)"/>
+    <rect x="424" y="516" width="112" height="8" rx="4" fill="#8E8980"/>
+  </g>
+</svg>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Saya — Raka Pratama</title>
+  <meta name="description" content="Cerita singkat, latar belakang pendidikan, pengalaman organisasi, pencapaian lomba, serta unduhan CV publik Raka Pratama." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Loncat ke konten utama</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="Beranda Raka Pratama">
+        <span class="brand__mark" aria-hidden="true">R</span>
+        <span>Raka Pratama</span>
+      </a>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="about.html" class="nav-link" data-nav-link>Tentang</a></li>
+          <li><a href="projects.html" class="nav-link" data-nav-link>Karya</a></li>
+          <li><a href="contact.html" class="nav-link" data-nav-link>Kontak</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn theme-toggle" aria-label="Aktifkan mode gelap" title="Ubah tema">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-open aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <div class="mobile-nav__backdrop" data-menu-close></div>
+    <aside class="mobile-nav__panel" aria-label="Menu mobile">
+      <div>
+        <div class="mobile-nav__head">
+          <a href="index.html" class="brand"><span class="brand__mark" aria-hidden="true">R</span><span>Raka Pratama</span></a>
+          <button type="button" class="icon-btn" data-menu-close aria-label="Tutup menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+        </div>
+        <ul class="mobile-nav__list">
+          <li><a href="index.html" class="mobile-nav__link" data-nav-link><span>Beranda</span><span class="mono-index">01</span></a></li>
+          <li><a href="about.html" class="mobile-nav__link" data-nav-link><span>Tentang</span><span class="mono-index">02</span></a></li>
+          <li><a href="projects.html" class="mobile-nav__link" data-nav-link><span>Karya</span><span class="mono-index">03</span></a></li>
+          <li><a href="contact.html" class="mobile-nav__link" data-nav-link><span>Kontak</span><span class="mono-index">04</span></a></li>
+        </ul>
+      </div>
+      <div class="mobile-nav__footer">
+        <p>Yogyakarta, Indonesia</p>
+        <p style="margin-top: 0.25rem;">halo.rakapratama@gmail.com</p>
+      </div>
+    </aside>
+  </div>
+
+  <main id="main">
+    <!-- Page Header -->
+    <section class="page-hero">
+      <div class="container" data-reveal>
+        <span class="eyebrow">Tentang Saya</span>
+        <h1>Belajar merancang ruang digital yang <em>jujur</em> dan mudah dipakai.</h1>
+        <p>Sedikit cerita di balik minat saya pada web development, tipografi rapi, dan perjalanan belajar yang masih terus bertumbuh.</p>
+      </div>
+    </section>
+
+    <!-- Portrait + Story -->
+    <section class="section">
+      <div class="container about-grid">
+        <aside class="about-portrait-wrap" data-reveal>
+          <figure class="about-portrait">
+            <img src="assets/images/portrait.svg" alt="Foto profil Raka Pratama" />
+          </figure>
+          <div class="about-quickfacts">
+            <div class="fact-row">
+              <span>Nama</span>
+              <strong>Raka Pratama</strong>
+            </div>
+            <div class="fact-row">
+              <span>Domisili</span>
+              <strong>Yogyakarta, Indonesia</strong>
+            </div>
+            <div class="fact-row">
+              <span>Fokus</span>
+              <strong>Web Dev &amp; UI/UX</strong>
+            </div>
+            <div class="fact-row">
+              <span>Status</span>
+              <strong>Pelajar Aktif</strong>
+            </div>
+          </div>
+        </aside>
+
+        <div class="about-story" data-reveal style="--reveal-delay: 100ms;">
+          <h2>Antara kode yang rapi dan desain yang memberi ruang bernapas.</h2>
+          <p>
+            Saya memulai perjalanan ini dari rasa penasaran sederhana: bagaimana sebuah halaman web bisa terasa sehangat dan senyaman membaca majalah cetak yang tertata rapi? Dari mencoba mengubah warna dan jenis huruf pada template blog sekolah, saya mulai jatuh cinta pada pertemuan antara logika pemrograman dan kepekaan visual.
+          </p>
+          <p>
+            Sebagai pelajar jurusan Rekayasa Perangkat Lunak, saya terbiasa memecahkan masalah nyata di sekitar &mdash; mulai dari membantu teman membangun alat latihan koding, merancang ulang pengalaman mencatat uang saku, hingga membuat katalog sederhana bagi pelaku usaha kopi lokal.
+          </p>
+          <p>
+            Ke depan, tujuan saya adalah terus memperdalam pengembangan front-end modern, aksesibilitas web, dan riset pengguna agar dapat berkontribusi pada produk digital yang bermanfaat luas dan ringan diakses oleh siapa saja.
+          </p>
+
+          <div class="about-values">
+            <div class="value-card">
+              <h3>Kejelasan di atas keramaian</h3>
+              <p>Setiap elemen di layar perlu memiliki alasan. Jika tidak membantu pengguna memahami pesan, lebih baik disederhanakan.</p>
+            </div>
+            <div class="value-card">
+              <h3>Ringan &amp; aksesibel</h3>
+              <p>Antarmuka yang baik harus tetap cepat dimuat di koneksi sederhana dan nyaman dinavigasi dengan ponsel maupun keyboard.</p>
+            </div>
+          </div>
+
+          <div class="cv-callout">
+            <div class="cv-callout__copy">
+              <strong>Simpan profil secara offline</strong>
+              <span>Format PDF ringkas &amp; aman &mdash; tanpa alamat rumah lengkap atau nomor telepon pribadi.</span>
+            </div>
+            <a href="assets/CV-Raka-Pratama.pdf" download="CV-Raka-Pratama.pdf" class="btn btn--primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Unduh CV / Resume (PDF)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Experience Timeline -->
+    <section class="section section--bordered">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="section-header__copy">
+            <span class="eyebrow">Perjalanan</span>
+            <h2 class="section-title">Pendidikan, organisasi, dan <em>pengalaman</em>.</h2>
+          </div>
+        </div>
+
+        <div class="timeline-columns">
+          <!-- Pendidikan & Kursus -->
+          <div data-reveal>
+            <h3 class="timeline-group__title">
+              <span class="mono-index">01</span>
+              <span>Pendidikan &amp; Kursus</span>
+            </h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="timeline-item__period">2024 &mdash; Sekarang</span>
+                <h4 class="timeline-item__title">Rekayasa Perangkat Lunak</h4>
+                <p class="timeline-item__org">SMK Negeri 2 Yogyakarta</p>
+                <p class="timeline-item__desc">Mempelajari pemrograman web, logika algoritma, struktur basis data, dan kerja kolaborasi berbasis proyek.</p>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-item__period">2025</span>
+                <h4 class="timeline-item__title">Front-End Web &amp; Aksesibilitas Dasar</h4>
+                <p class="timeline-item__org">Kelas Daring Mandiri</p>
+                <p class="timeline-item__desc">Menyelesaikan proyek akhir Ruang Aksara menggunakan HTML5 semantik, CSS Grid, dan JavaScript tanpa framework.</p>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-item__period">2024</span>
+                <h4 class="timeline-item__title">Pengantar Desain UI/UX</h4>
+                <p class="timeline-item__org">Komunitas Desain Lokal</p>
+                <p class="timeline-item__desc">Berlatih membuat user persona, wireframe, design system sederhana, dan prototipe interaktif di Figma.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Pengalaman, Lomba & Organisasi -->
+          <div data-reveal style="--reveal-delay: 100ms;">
+            <h3 class="timeline-group__title">
+              <span class="mono-index">02</span>
+              <span>Pengalaman &amp; Pencapaian</span>
+            </h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="timeline-item__period">2026</span>
+                <h4 class="timeline-item__title">Finalis Top 8 &mdash; Kompetisi UI/UX Regional</h4>
+                <p class="timeline-item__org">Studi Kasus: CatatUang</p>
+                <p class="timeline-item__desc">Merancang prototipe aplikasi keuangan harian pelajar beserta dokumentasi riset dan uji kegunaan singkat.</p>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-item__period">2025 &mdash; 2026</span>
+                <h4 class="timeline-item__title">Koordinator Divisi Kreatif</h4>
+                <p class="timeline-item__org">Pameran Seni Pekan Rupa</p>
+                <p class="timeline-item__desc">Menyusun sistem visual, 4 seri poster cetak A2, dan 12 template media sosial yang digunakan oleh seluruh panitia.</p>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-item__period">2025</span>
+                <h4 class="timeline-item__title">Juara 2 &mdash; Lomba Web Design Kota</h4>
+                <p class="timeline-item__org">Studi Kasus: Jelajah Jogja</p>
+                <p class="timeline-item__desc">Membangun panduan wisata budaya interaktif dengan filter rute setengah hari dan antarmuka responsif.</p>
+              </article>
+              <article class="timeline-item">
+                <span class="timeline-item__period">2025</span>
+                <h4 class="timeline-item__title">Mentor Pengantar Web &amp; Magang Proyek Mini</h4>
+                <p class="timeline-item__org">Klub Pemrograman Sekolah &amp; Kopi Senja</p>
+                <p class="timeline-item__desc">Mendampingi 25+ anggota baru mempelajari HTML/CSS serta membantu pembuatan katalog web UMKM lokal.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand"><span class="brand__mark" aria-hidden="true">R</span><span>Raka Pratama</span></a>
+          <p>Portofolio personal berisi karya terpilih pengembangan web, desain antarmuka, dan eksplorasi visual dari Yogyakarta.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Navigasi</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="about.html">Tentang Saya</a></li>
+            <li><a href="projects.html">Karya &amp; Proyek</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Terhubung</h3>
+          <ul class="footer-list">
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://behance.net" target="_blank" rel="noopener noreferrer">Behance</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram Karya</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Raka Pratama. Dibangun dengan HTML, CSS, &amp; JavaScript.</p>
+        <div class="footer-socials" aria-label="Tautan media sosial">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+          <a href="https://behance.net" target="_blank" rel="noopener noreferrer" aria-label="Behance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h5.5a2.5 2.5 0 0 1 0 5H3z"></path><path d="M3 12h6a2.5 2.5 0 0 1 0 5H3z"></path><path d="M14 13.5h7a3.5 3.5 0 0 0-7 0v0a3.5 3.5 0 0 0 6.2 2.2"></path><line x1="15.5" y1="7.5" x2="19.5" y2="7.5"></line></svg></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" role="img" aria-labelledby="title">
+  <title id="title">Antarmuka peta interaktif Jelajah Jogja pada tablet</title>
+  <defs>
+    <linearGradient id="desk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECE7DD"/>
+      <stop offset="100%" stop-color="#D8CFC0"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#191816" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="960" height="660" fill="url(#desk)"/>
+  <line x1="0" y1="530" x2="960" y2="530" stroke="#C8BEAD" stroke-width="1"/>
+
+  <!-- Tablet Frame -->
+  <g transform="translate(142, 86)" filter="url(#shadow)">
+    <rect width="676" height="476" rx="28" fill="#1F1E1C"/>
+    <rect x="16" y="16" width="644" height="444" rx="14" fill="#F7F5F0"/>
+
+    <!-- Sidebar inside app -->
+    <rect x="16" y="16" width="228" height="444" rx="14" fill="#FFFFFF"/>
+    <rect x="230" y="16" width="14" height="444" fill="#FFFFFF"/>
+    <line x1="244" y1="16" x2="244" y2="460" stroke="#E5E1D8"/>
+
+    <text x="38" y="54" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="1.5" fill="#2A4D3E">PANDUAN RUTE</text>
+    <text x="38" y="80" font-family="Georgia, serif" font-size="24" fill="#191816">Jelajah Jogja</text>
+
+    <!-- Filter chips -->
+    <rect x="38" y="98" width="68" height="22" rx="11" fill="#2A4D3E"/>
+    <text x="72" y="112" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#FFFFFF">½ Hari</text>
+    <rect x="112" y="98" width="66" height="22" rx="11" fill="#F0EDE6"/>
+    <text x="145" y="112" text-anchor="middle" font-family="sans-serif" font-size="8.5" fill="#5C574F">Sejarah</text>
+
+    <!-- Destination cards -->
+    <g>
+      <rect x="36" y="138" width="188" height="86" rx="10" fill="#F8F7F4" stroke="#2A4D3E" stroke-width="1.2"/>
+      <rect x="48" y="150" width="54" height="62" rx="6" fill="#C47B5B" fill-opacity="0.85"/>
+      <text x="114" y="168" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#191816">Taman Sari</text>
+      <text x="114" y="184" font-family="sans-serif" font-size="8.5" fill="#6F6A61">08.00 – 10.00</text>
+      <rect x="114" y="196" width="52" height="5" rx="2.5" fill="#2A4D3E" fill-opacity="0.6"/>
+
+      <rect x="36" y="236" width="188" height="86" rx="10" fill="#F8F7F4" stroke="#E5E1D8"/>
+      <rect x="48" y="248" width="54" height="62" rx="6" fill="#3B5C4E" fill-opacity="0.85"/>
+      <text x="114" y="266" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#191816">Kotagede</text>
+      <text x="114" y="282" font-family="sans-serif" font-size="8.5" fill="#6F6A61">10.30 – 12.30</text>
+      <rect x="114" y="294" width="66" height="5" rx="2.5" fill="#CFC9BC"/>
+
+      <rect x="36" y="334" width="188" height="86" rx="10" fill="#F8F7F4" stroke="#E5E1D8"/>
+      <rect x="48" y="346" width="54" height="62" rx="6" fill="#8C8375" fill-opacity="0.85"/>
+      <text x="114" y="364" font-family="sans-serif" font-size="10.5" font-weight="600" fill="#191816">Kraton</text>
+      <text x="114" y="380" font-family="sans-serif" font-size="8.5" fill="#6F6A61">13.30 – 15.00</text>
+      <rect x="114" y="392" width="48" height="5" rx="2.5" fill="#CFC9BC"/>
+    </g>
+
+    <!-- Stylized minimalist map -->
+    <g>
+      <rect x="245" y="16" width="415" height="444" fill="#EFECE4"/>
+      <!-- Soft contour shapes -->
+      <path d="M245 120 Q360 80 440 160 T660 110 L660 16 L245 16 Z" fill="#E5E0D5"/>
+      <path d="M245 360 Q380 310 510 380 T660 350 L660 460 L245 460 Z" fill="#E2DDD1"/>
+      <!-- Roads -->
+      <g stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round">
+        <path d="M265 110 C350 180, 420 220, 640 245"/>
+        <path d="M360 28 C370 160, 410 300, 445 448"/>
+        <path d="M510 38 C520 175, 495 305, 580 446"/>
+      </g>
+      <g stroke="#FFFFFF" stroke-width="2.5" fill="none">
+        <path d="M245 268 L660 146"/>
+        <path d="M245 344 L660 326"/>
+      </g>
+      <!-- Curated dotted route -->
+      <path d="M342 292 Q390 240 434 218 T558 296" fill="none" stroke="#2A4D3E" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+
+      <!-- Map pins -->
+      <g>
+        <circle cx="342" cy="292" r="18" fill="#2A4D3E" fill-opacity="0.16"/>
+        <circle cx="342" cy="292" r="9" fill="#2A4D3E" stroke="#FFFFFF" stroke-width="3"/>
+      </g>
+      <g>
+        <circle cx="434" cy="218" r="14" fill="#2A4D3E" fill-opacity="0.12"/>
+        <circle cx="434" cy="218" r="8" fill="#C47B5B" stroke="#FFFFFF" stroke-width="2.5"/>
+      </g>
+      <g>
+        <circle cx="558" cy="296" r="14" fill="#2A4D3E" fill-opacity="0.12"/>
+        <circle cx="558" cy="296" r="8" fill="#2A4D3E" stroke="#FFFFFF" stroke-width="2.5"/>
+      </g>
+
+      <!-- Floating preview card on map -->
+      <rect x="434" y="54" width="198" height="72" rx="12" fill="#FFFFFF" fill-opacity="0.96" stroke="#E5E1D8"/>
+      <text x="452" y="80" font-family="ui-monospace, monospace" font-size="8" fill="#2A4D3E">3 TITIK TERHUBUNG</text>
+      <text x="452" y="100" font-family="sans-serif" font-size="12" font-weight="600" fill="#191816">Rute Jalan Kaki 4,2 km</text>
+      <rect x="452" y="110" width="84" height="4" rx="2" fill="#D5D0C5"/>
+    </g>
+  </g>
+</svg>

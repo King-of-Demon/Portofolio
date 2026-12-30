@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak — Raka Pratama</title>
+  <meta name="description" content="Hubungi Raka Pratama secara aman dan profesional melalui email karya, formulir kontak sederhana, atau platform media sosial." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Loncat ke konten utama</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="Beranda Raka Pratama">
+        <span class="brand__mark" aria-hidden="true">R</span>
+        <span>Raka Pratama</span>
+      </a>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="about.html" class="nav-link" data-nav-link>Tentang</a></li>
+          <li><a href="projects.html" class="nav-link" data-nav-link>Karya</a></li>
+          <li><a href="contact.html" class="nav-link" data-nav-link>Kontak</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn theme-toggle" aria-label="Aktifkan mode gelap" title="Ubah tema">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" data-menu-open aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <div class="mobile-nav__backdrop" data-menu-close></div>
+    <aside class="mobile-nav__panel" aria-label="Menu mobile">
+      <div>
+        <div class="mobile-nav__head">
+          <a href="index.html" class="brand"><span class="brand__mark" aria-hidden="true">R</span><span>Raka Pratama</span></a>
+          <button type="button" class="icon-btn" data-menu-close aria-label="Tutup menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+        </div>
+        <ul class="mobile-nav__list">
+          <li><a href="index.html" class="mobile-nav__link" data-nav-link><span>Beranda</span><span class="mono-index">01</span></a></li>
+          <li><a href="about.html" class="mobile-nav__link" data-nav-link><span>Tentang</span><span class="mono-index">02</span></a></li>
+          <li><a href="projects.html" class="mobile-nav__link" data-nav-link><span>Karya</span><span class="mono-index">03</span></a></li>
+          <li><a href="contact.html" class="mobile-nav__link" data-nav-link><span>Kontak</span><span class="mono-index">04</span></a></li>
+        </ul>
+      </div>
+      <div class="mobile-nav__footer">
+        <p>Yogyakarta, Indonesia</p>
+        <p style="margin-top: 0.25rem;">halo.rakapratama@gmail.com</p>
+      </div>
+    </aside>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container" data-reveal>
+        <span class="eyebrow">Kontak</span>
+        <h1>Mari berdiskusi dengan cara yang <em>aman</em> dan profesional.</h1>
+        <p>Terbuka untuk diskusi proyek web sederhana, kolaborasi lomba, peluang magang pelajar, maupun berbagi masukan seputar desain.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <!-- Left Info Column -->
+        <div class="contact-info" data-reveal>
+          <div class="email-card">
+            <span class="email-card__label">Email Khusus Karya</span>
+            <a href="mailto:halo.rakapratama@gmail.com" class="email-card__address">halo.rakapratama@gmail.com</a>
+            <div class="email-card__actions">
+              <button type="button" class="btn btn--primary btn--sm" data-copy-email>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span>Salin Email</span>
+              </button>
+              <a href="mailto:halo.rakapratama@gmail.com" class="btn btn--secondary btn--sm">Buka Aplikasi Email</a>
+            </div>
+          </div>
+
+          <div class="privacy-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            <p>
+              Demi menjaga privasi, nomor telepon pribadi dan alamat rumah tidak dicantumkan secara terbuka. Komunikasi awal dapat dilakukan melalui email karya atau formulir di samping.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="footer-heading" style="margin-bottom: 0.85rem;">Media Sosial &amp; Profil Belajar</h2>
+            <div class="social-cards">
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-card">
+                <div class="social-card__left">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                  <div><strong>LinkedIn</strong><span>Profil profesional</span></div>
+                </div>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-card">
+                <div class="social-card__left">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  <div><strong>GitHub</strong><span>Kode &amp; latihan</span></div>
+                </div>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+
+              <a href="https://behance.net" target="_blank" rel="noopener noreferrer" class="social-card">
+                <div class="social-card__left">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h5.5a2.5 2.5 0 0 1 0 5H3z"></path><path d="M3 12h6a2.5 2.5 0 0 1 0 5H3z"></path><path d="M14 13.5h7a3.5 3.5 0 0 0-7 0v0a3.5 3.5 0 0 0 6.2 2.2"></path><line x1="15.5" y1="7.5" x2="19.5" y2="7.5"></line></svg>
+                  <div><strong>Behance</strong><span>Galeri desain</span></div>
+                </div>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-card">
+                <div class="social-card__left">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                  <div><strong>Instagram</strong><span>Catatan karya</span></div>
+                </div>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Form Column -->
+        <div class="contact-form-card" data-reveal style="--reveal-delay: 100ms;">
+          <form data-contact-form novalidate>
+            <h2>Kirim Pesan</h2>
+            <p>Biasanya saya membalas dalam 1&ndash;2 hari kerja.</p>
+
+            <div class="form-group">
+              <span class="form-label">Topik (opsional)</span>
+              <div class="topic-chips" role="group" aria-label="Pilih topik pesan">
+                <button type="button" class="topic-chip is-active" data-topic="Kolaborasi Proyek">Kolaborasi Proyek</button>
+                <button type="button" class="topic-chip" data-topic="Magang Pelajar">Magang Pelajar</button>
+                <button type="button" class="topic-chip" data-topic="Diskusi UI/UX">Diskusi UI/UX</button>
+                <button type="button" class="topic-chip" data-topic="Sapaan Umum">Sapaan Umum</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="name" class="form-label">Nama</label>
+              <input type="text" id="name" name="name" class="form-control" placeholder="Contoh: Nadia Kusuma" required autocomplete="name" />
+              <span class="form-error" data-error-for="name" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email Pengirim</label>
+              <input type="email" id="email" name="email" class="form-control" placeholder="nama@email.com" required autocomplete="email" />
+              <span class="form-error" data-error-for="email" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">
+                <span>Pesan</span>
+                <small data-char-count>0 / 1000</small>
+              </label>
+              <textarea id="message" name="message" class="form-control" maxlength="1000" placeholder="Ceritakan singkat kebutuhan, ide proyek, atau pertanyaanmu..." required></textarea>
+              <span class="form-error" data-error-for="message" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary" style="width: 100%;">
+              <span>Kirim Pesan</span>
+              <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+
+          <div class="form-success" data-form-success hidden>
+            <div class="form-success__icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <h3>Terima kasih, <span data-sender-name>teman</span>!</h3>
+            <p>
+              Formulir sudah tervalidasi. Karena portofolio ini bersifat statis (tanpa server backend), kamu bisa langsung melanjutkan pengiriman melalui aplikasi email bawaanmu.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; justify-content: center; margin-top: 0.5rem;">
+              <a href="mailto:halo.rakapratama@gmail.com" class="btn btn--primary btn--sm" data-mailto-fallback>Lanjutkan via Email</a>
+              <button type="button" class="btn btn--secondary btn--sm" data-reset-form>Tulis Pesan Lain</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section--bordered">
+      <div class="container container--narrow">
+        <div class="section-header" data-reveal>
+          <div class="section-header__copy">
+            <span class="eyebrow">Pertanyaan Umum</span>
+            <h2 class="section-title">Hal yang sering <em>ditanyakan</em>.</h2>
+          </div>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Apakah terbuka untuk kolaborasi tugas atau lomba?</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+            <div class="faq-panel">
+              <p>Tentu! Selama jadwalnya cocok dengan aktivitas belajar, saya sangat antusias berkolaborasi dalam tim desain UI/UX maupun front-end web.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Berapa lama waktu membalas email atau pesan?</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+            <div class="faq-panel">
+              <p>Biasanya saya merespons dalam waktu 1&ndash;2 hari kerja melalui email khusus karya.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Apakah bisa meminta salinan CV lengkap?</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+            <div class="faq-panel">
+              <p>Kamu dapat langsung mengunduh CV versi publik di halaman Tentang. Versi lengkap untuk keperluan magang resmi dapat diminta lewat email.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand"><span class="brand__mark" aria-hidden="true">R</span><span>Raka Pratama</span></a>
+          <p>Portofolio personal berisi karya terpilih pengembangan web, desain antarmuka, dan eksplorasi visual dari Yogyakarta.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Navigasi</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="about.html">Tentang Saya</a></li>
+            <li><a href="projects.html">Karya &amp; Proyek</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Terhubung</h3>
+          <ul class="footer-list">
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://behance.net" target="_blank" rel="noopener noreferrer">Behance</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram Karya</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Raka Pratama. Dibangun dengan HTML, CSS, &amp; JavaScript.</p>
+        <div class="footer-socials" aria-label="Tautan media sosial">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+          <a href="https://behance.net" target="_blank" rel="noopener noreferrer" aria-label="Behance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h5.5a2.5 2.5 0 0 1 0 5H3z"></path><path d="M3 12h6a2.5 2.5 0 0 1 0 5H3z"></path><path d="M14 13.5h7a3.5 3.5 0 0 0-7 0v0a3.5 3.5 0 0 0 6.2 2.2"></path><line x1="15.5" y1="7.5" x2="19.5" y2="7.5"></line></svg></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
